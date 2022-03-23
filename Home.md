@@ -7,4 +7,4 @@
  - [FindFirstDescendant](https://github.com/SetAsync/Tree/wiki/FindFirstDescendant)
  
 ***Other***
-[FindFirstElementOfList](https://github.com/SetAsync/Tree/wiki/FindFirstElementOfList)
+- [FindFirstElementOfList](https://github.com/SetAsync/Tree/wiki/FindFirstElementOfList)
