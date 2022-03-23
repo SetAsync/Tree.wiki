@@ -5,7 +5,7 @@ FindFirstElementOfList will go through the provided list of instances until it f
 |Argument|Type|Description|
 |-|-|-|
 |Instances|[Table](https://developer.roblox.com/en-us/articles/Table)|The list of instances to search through.|
-|Terms|[Table](https://developer.roblox.com/en-us/articles/Table)|A table of requirements. [ View requirements documentation here. ]
+|Terms|[Table](https://developer.roblox.com/en-us/articles/Table)|[A table of requirements. \[ View requirements documentation here. \]](https://github.com/SetAsync/Tree/wiki/Terms-Table)
 
 **Returns**
 |Name|Type|Description|
