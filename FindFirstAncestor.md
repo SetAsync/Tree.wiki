@@ -5,7 +5,7 @@ FindFirstAncestor will go through the provided instance's ancestors until it fin
 |Argument|Type|Description|
 |-|-|-|
 |Object|[Instance](https://developer.roblox.com/en-us/api-reference/class/Instance)|The instance whose ancestors you are going through.|
-|Term|[Table](https://developer.roblox.com/en-us/articles/Table)|A table of requirements. [ View requirements documentation here. ]
+|Terms|[Table](https://developer.roblox.com/en-us/articles/Table)|A table of requirements. [ View requirements documentation here. ]
 
 **Returns**
 |Name|Type|Description|
