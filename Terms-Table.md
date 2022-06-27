@@ -1,3 +1,4 @@
+
 # Terms Table
 A terms table is a list of "requirements" for an instance to have.
 You can use these terms to distinguish what your target looks like, and have as many terms as you like.
@@ -59,6 +60,22 @@ If no value is provided then each instance will only be required to have A value
 > ```lua
 > {"Attribute", "DealDamage", 56}
 > ```
+
+**Function**
+Arguments:
+|Argument Name| Argument Description|
+|--|--|
+| [Function(object) -> bool](https://developer.roblox.com/en-us/articles/Function)|A function which will be called for each object. It should take the object value as a paramater and return `True` if it is applicable.|
+
+
+> Example Usage (Not including the term table):
+> ```lua
+>{"Function", function(X)
+>    local MyFancySystem = require(script.MyFancySystem)
+>    return MyFancySystem.IsApplicable(X)
+>end}
+> ```
+
 
 **Tree**
 This is the most complex requirement, using the `Tree` requirement you can check if an instance has other instances. You can use this to check if a model has a humanoid inside of it, you provide a function to use, such as "FindFirstChild" and then you provide a Term Table, by doing this you can check the children of an instance to make sure it's children abide by your Term Table.
